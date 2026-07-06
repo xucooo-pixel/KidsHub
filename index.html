@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KidsHub - ბავშვთა განვითარება და გართობა</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container header-container">
+        <div class="logo">
+          <span class="logo-icon">🎈</span>
+          <span class="logo-text"
+            >Kids<span class="logo-accent">Hub</span></span
+          >
+        </div>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="#" class="active">მთავარი</a></li>
+            <li><a href="#">სივრცეები</a></li>
+            <li><a href="#">როგორ მუშაობს</a></li>
+            <li><a href="#">კონტაქტი</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero-section">
+      <div class="container hero-container">
+        <h1>აღმოაჩინე და დაჯავშნე საუკეთესო სივრცე შენი შვილისთვის</h1>
+        <p>
+          დაბადების დღის ცენტრები, სპორტული წრეები და გასართობი აქტივობები ერთ
+          პლატფორმაზე.
+        </p>
+
+        <div class="filter-panel">
+          <div class="filter-group">
+            <label for="category">აქტივობა</label>
+            <select id="category">
+              <option value="all">ყველა აქტივობა</option>
+              <option value="party">დაბადების დღის ცენტრი</option>
+              <option value="sport">სპორტი / ცურვა</option>
+              <option value="art">ხატვა / განვითარება</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="age">ასაკი</label>
+            <select id="age">
+              <option value="all">ნებისმიერი ასაკი</option>
+              <option value="toddler">1-4 წელი</option>
+              <option value="kid">5-9 წელი</option>
+              <option value="teen">10+ წელი</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="location">ლოკაცია</label>
+            <select id="location">
+              <option value="all">ყველა უბანი</option>
+              <option value="saburtalo">საბურთალო</option>
+              <option value="vake">ვაკე</option>
+              <option value="gldani">გლდანი</option>
+            </select>
+          </div>
+          <button class="btn-search" id="searchBtn">ძებნა</button>
+        </div>
+      </div>
+    </section>
+
+    <main class="container main-content">
+      <h2 class="section-title">პოპულარული სივრცეები</h2>
+      <div class="spaces-grid" id="spacesGrid"></div>
+    </main>
+
+    <div class="assistant-widget" id="assistantWidget">
+      <div class="chat-header" id="chatHeader">
+        <span class="status-dot"></span>
+        <p>პირადი ასისტენტი მშობლებისთვის</p>
+        <span class="toggle-icon">▲</span>
+      </div>
+      <div class="chat-body" id="chatBody">
+        <div class="chat-messages" id="chatMessages">
+          <div class="message assistant">
+            მოგესალმებით! მე ვარ თქვენი პირადი ასისტენტი. დამეხმარებით შეგირჩიოთ
+            საუკეთესო განრიგი თქვენი პატარასთვის?
+          </div>
+        </div>
+        <div class="chat-input-area">
+          <input type="text" id="chatInput" placeholder="მოგვწერეთ აქ..." />
+          <button id="sendBtn">➤</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
